@@ -1,0 +1,1371 @@
+[
+  {
+    "slug": "catskills-cabin",
+    "number": 1,
+    "name": "Catskills Cabin",
+    "short": "Cabin",
+    "tier": "Budget",
+    "region": "Catskills, NY",
+    "nights": 2,
+    "dates": "Fri Apr 2 – Sun Apr 4, 2027",
+    "perPerson": {
+      "low": 350,
+      "high": 600
+    },
+    "flights": "Drive (2–3 hours from Brooklyn)",
+    "passport": false,
+    "tagline": "Hot tub, fire pit, poker and a brewery run. The easiest one to book.",
+    "summary": "Drive up, split a cabin, and spend the weekend between a diner, Hunter Mountain, and the hot tub.",
+    "bestFor": "Low-key hang, hot tub, cards",
+    "biggestRisk": "Host rules on groups, cool April weather",
+    "costs": [
+      [
+        "Location",
+        "Catskills, NY, roughly 2–3 hours' drive from Brooklyn",
+        ""
+      ],
+      [
+        "Stay",
+        "3–4 bedroom cabin that sleeps 8, with hot tub, fire pit and game room; 2 nights at about $500–$800 a night",
+        "$165–$270"
+      ],
+      [
+        "Food and drink",
+        "Group grocery run, one sit-down dinner, a stocked bar",
+        "$100–$150"
+      ],
+      [
+        "Activities",
+        "Axe throwing, a brewery or distillery stop, poker night, hiking",
+        "$50–$120"
+      ],
+      [
+        "Gas and tolls",
+        "Carpooling",
+        "$30–$60"
+      ]
+    ],
+    "totalLabel": "$350–$600",
+    "activities": [
+      {
+        "name": "Axe throwing",
+        "price": "Varies by venue; check current rates",
+        "note": "Book a lane near the cabin if the group wants one.",
+        "url": "",
+        "icon": "axe"
+      },
+      {
+        "name": "Brewery stops around Hunter",
+        "price": "Pay as you go",
+        "note": "Hunter Mountain Brewery, West Kill Brewing, Rip Van Winkle and Upward Brewing (120 acres with hiking and fire pits) are all in the Hunter area.",
+        "url": "https://www.iloveny.com/blog/post/48-hours-in-hunter/",
+        "icon": "beer"
+      },
+      {
+        "name": "Hunter Mountain skyride",
+        "price": "Check current ticket price",
+        "note": "A scenic skyride to the 3,200-foot summit. A nearby ski area may still be open in early April.",
+        "url": "https://www.iloveny.com/blog/post/48-hours-in-hunter/",
+        "icon": "mountain"
+      },
+      {
+        "name": "Poker night and hot tub",
+        "price": "Free",
+        "note": "Bring chips and a deck. The cabin is the activity.",
+        "url": "",
+        "icon": "cards"
+      }
+    ],
+    "stays": [
+      {
+        "name": "Catskills cabin with wood-fired hot tub and fire pit",
+        "platform": "VRBO",
+        "url": "https://www.vrbo.com/en-sg/p3660159vb",
+        "note": "2 bedrooms plus a sleeper sofa, wood-burning stove."
+      },
+      {
+        "name": "Casa Lobo, East Jewett",
+        "platform": "Airbnb",
+        "url": "https://airbnb.com/h/casalobony",
+        "note": "3 bedrooms, hot tub, pool table, 10 minutes to ski."
+      }
+    ],
+    "stayNote": "These listings sleep 8; check dates and the total price before booking.",
+    "weekend": [
+      {
+        "day": "Friday",
+        "plan": "Drive up, grocery run, fire pit and cards."
+      },
+      {
+        "day": "Saturday",
+        "plan": "Axe throwing or a brewery stop, a cabin dinner and the hot tub."
+      },
+      {
+        "day": "Sunday",
+        "plan": "Brunch and the drive home."
+      }
+    ],
+    "watchOuts": [
+      "Many cabin listings restrict parties or events, and some charge about $50 per person per night above a base of 6 guests. Read the house rules and confirm the guest count and purpose with the host before paying.",
+      "Early April is cool and muddy. The hot tub and fire pit carry the weekend, and a nearby ski area may still be open.",
+      "Collin and his friends' home cities aren't set, so the drive may be longer for them."
+    ],
+    "sources": [
+      {
+        "title": "Catskills cabin on VRBO (guest limits and party rules)",
+        "url": "https://www.vrbo.com/5413085"
+      }
+    ],
+    "heroCaption": "Kaaterskill Falls, near Tannersville. About 2–3 hours from Brooklyn.",
+    "places": [
+      {
+        "kind": "Stay",
+        "name": "Casa Lobo",
+        "line": "East Jewett. 3 bedrooms, hot tub, pool table, about 10 minutes from skiing.",
+        "url": "https://airbnb.com/h/casalobony",
+        "image": "stays/casa-lobo.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Catskills cabin",
+        "line": "Wood-fired hot tub, fire pit, 2 bedrooms plus a sleeper sofa.",
+        "url": "https://www.vrbo.com/en-sg/p3660159vb",
+        "image": "stays/catskills-cabin.jpg"
+      },
+      {
+        "kind": "Eat",
+        "name": "Phoenicia Diner",
+        "line": "Breakfast or lunch on the way in or out. The classic stop in town.",
+        "url": "https://www.phoeniciadiner.com/",
+        "image": "spots/phoenicia-diner.jpg"
+      },
+      {
+        "kind": "Eat",
+        "name": "Last Chance Cheese",
+        "line": "Tannersville. Sandwiches and a cheese counter if you want lunch in town.",
+        "url": "https://www.lastchanceonline.com/"
+      },
+      {
+        "kind": "Do",
+        "name": "Hunter Mountain",
+        "line": "Skiing can still be open in early April. Skyride when it isn’t.",
+        "url": "https://www.huntermtn.com/",
+        "image": "spots/hunter-mountain.jpg"
+      },
+      {
+        "kind": "Do",
+        "name": "Kaaterskill Falls",
+        "line": "Short hike. Trails are muddy in April, so bring real shoes.",
+        "url": "https://www.alltrails.com/trail/us/new-york/kaaterskill-falls-trail",
+        "image": "catskills-cabin-hero.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "montreal-weekend",
+    "number": 7,
+    "name": "Montréal Weekend",
+    "short": "Montréal",
+    "tier": "Budget (city)",
+    "region": "Old Montréal, Québec",
+    "nights": 2,
+    "dates": "Fri Apr 2 – Sun Apr 4, 2027",
+    "perPerson": {
+      "low": 520,
+      "high": 880
+    },
+    "flights": "Drive (about 6 hours from Brooklyn)",
+    "passport": true,
+    "tagline": "Poutine, smoked meat, a pub crawl and bars that stay open late.",
+    "summary": "Drive up for two nights in Old Montréal: smoked meat, poutine, and bars that stay open late.",
+    "bestFor": "Old Port food, pub crawl, late bars",
+    "biggestRisk": "Cold April weather, prices in local dollars",
+    "costs": [
+      [
+        "Location",
+        "Old Montréal or the Plateau; about a 6-hour drive from Brooklyn (my estimate)",
+        ""
+      ],
+      [
+        "Stay",
+        "3 hotel rooms (2 per room), 2 nights at about $140–$220 a room per night with taxes",
+        "$140–$220"
+      ],
+      [
+        "Food",
+        "Poutine, smoked meat, one steakhouse dinner, about $60–$90 a day (my estimate)",
+        "$180–$270"
+      ],
+      [
+        "Activities",
+        "A pub crawl ($49), plus an escape room ($30–$40) or go-karting ($31)",
+        "$80–$130"
+      ],
+      [
+        "Nightlife",
+        "Bar tabs and covers (my estimate)",
+        "$60–$150"
+      ],
+      [
+        "Gas, tolls and parking",
+        "Two cars, hotel parking (my estimate)",
+        "$60–$110"
+      ]
+    ],
+    "totalLabel": "$520–$880",
+    "activities": [
+      {
+        "name": "Pub Crawl MTL",
+        "price": "About $41–$49 per person",
+        "note": "A guided four-hour crawl through several bars, ending at a nightclub with VIP entry and no cover. Runs Friday and Saturday nights. Dress code: no hats, sandals, sleeveless shirts or sportswear.",
+        "url": "https://www.expedia.com/things-to-do/montreal-guided-bar-crawl-with-free-shots-and-club-entry.a48039514.activity-details",
+        "icon": "beer"
+      },
+      {
+        "name": "Haunted Montréal Pub Crawl",
+        "price": "Check current price",
+        "note": "A 2.5-hour tour of three haunted drinking spots. Listed on Sundays at 3 PM, which is a fit for April 4. Drinks are bought at regular prices.",
+        "url": "https://www.expedia.com/things-to-do/haunted-montreal-pub-crawl.a48019727.activity-details",
+        "icon": "ghost"
+      },
+      {
+        "name": "Escape room or go-karting",
+        "price": "$30–$40 / $31",
+        "note": "A daytime Saturday activity that doesn't need much planning.",
+        "url": "",
+        "icon": "key"
+      },
+      {
+        "name": "Steakhouse dinner at Gibby's",
+        "price": "About $60–$90 a day for food overall",
+        "note": "Gibby's in Old Montréal seats groups; book ahead.",
+        "url": "",
+        "icon": "fork"
+      }
+    ],
+    "stays": [
+      {
+        "name": "Hotel St. Paul",
+        "platform": "Orbitz",
+        "url": "https://orbitz.com/Old-Montreal-Montreal-Hotels-Wedding-Hotels.0-n6058206-0-tWeddingHotels.Travel-Guide-Filter-Hotels",
+        "note": "$164 a night with taxes and fees (March dates)."
+      },
+      {
+        "name": "Hotel Place d'Armes",
+        "platform": "Orbitz",
+        "url": "https://orbitz.com/Old-Montreal-Montreal-Hotels-Wedding-Hotels.0-n6058206-0-tWeddingHotels.Travel-Guide-Filter-Hotels",
+        "note": "$169 a night (March dates)."
+      },
+      {
+        "name": "Hotel Nelligan",
+        "platform": "Orbitz",
+        "url": "https://orbitz.com/Old-Montreal-Montreal-Hotels-Wedding-Hotels.0-n6058206-0-tWeddingHotels.Travel-Guide-Filter-Hotels",
+        "note": "$184 a night (March dates)."
+      },
+      {
+        "name": "Hotel William Gray",
+        "platform": "Orbitz",
+        "url": "https://orbitz.com/Old-Montreal-Montreal-Hotels-Wedding-Hotels.0-n6058206-0-tWeddingHotels.Travel-Guide-Filter-Hotels",
+        "note": "$228 a night (March dates)."
+      },
+      {
+        "name": "W Montréal and Hotel Le St-James",
+        "platform": "Yahoo guide",
+        "url": "https://www.yahoo.com/lifestyle/where-stay-eat-drink-unforgettable-091601609.html",
+        "note": "Named as party-hotel picks."
+      },
+      {
+        "name": "Hotel 10",
+        "platform": "Daily Hive",
+        "url": "https://dailyhive.com/montreal/montreal-bachelor-party-things-to-do",
+        "note": "Called the best-located for bachelor parties."
+      },
+      {
+        "name": "Old Port townhouse for six",
+        "platform": "Matador list",
+        "url": "https://matadornetwork.com/read/13-epic-airbnbs-montreal-bachelorette-weekend/",
+        "note": "A 2-bedroom at $213 a night; the article is older, so check current rates."
+      }
+    ],
+    "stayNote": "Rates are for March dates on Orbitz's Old Montréal hotel list, with taxes and fees included. Check April prices.",
+    "weekend": [
+      {
+        "day": "Friday",
+        "plan": "Drive up and eat in the Old Port."
+      },
+      {
+        "day": "Saturday",
+        "plan": "Brunch, an escape room, a steakhouse dinner and the pub crawl."
+      },
+      {
+        "day": "Sunday",
+        "plan": "Poutine and the drive home."
+      }
+    ],
+    "watchOuts": [
+      "Everyone needs a passport to cross the border.",
+      "The Montréal sources list prices in local dollars, which are probably Canadian, so real costs may come in below these figures.",
+      "April is cold, and the pub crawl and bars are the main outdoor-free plan."
+    ],
+    "sources": [
+      {
+        "title": "Joy: weekend cost",
+        "url": "https://withjoy.com/blog/23-epic-montreal-bachelorette-party-ideas-that-actually-work-guide/"
+      },
+      {
+        "title": "Orbitz: Old Montréal hotels",
+        "url": "https://orbitz.com/Old-Montreal-Montreal-Hotels-Wedding-Hotels.0-n6058206-0-tWeddingHotels.Travel-Guide-Filter-Hotels"
+      },
+      {
+        "title": "MTL Blog: bachelor ideas",
+        "url": "https://www.mtlblog.com/montreal-bachelor-party-ideas/join-in-on-a-pub-crawl-with-pub-crawl-mtl"
+      },
+      {
+        "title": "Daily Hive",
+        "url": "https://dailyhive.com/montreal/montreal-bachelor-party-things-to-do"
+      },
+      {
+        "title": "Yahoo bachelor guide",
+        "url": "https://www.yahoo.com/lifestyle/where-stay-eat-drink-unforgettable-091601609.html"
+      }
+    ],
+    "heroCaption": "Place Jacques-Cartier, Old Montréal. Hotel Nelson is the red building.",
+    "places": [
+      {
+        "kind": "Stay",
+        "name": "Rue Saint-Paul",
+        "line": "The hotel strip in Old Montréal. The three hotels below are on or just off this street.",
+        "url": "https://www.google.com/maps/search/?api=1&query=Rue+Saint-Paul+Ouest+Montreal",
+        "image": "spots/rue-saint-paul.jpg",
+        "imageNote": "The street, not a specific hotel."
+      },
+      {
+        "kind": "Stay",
+        "name": "Hôtel William Gray",
+        "line": "Boutique hotel in Old Montréal, with a rooftop.",
+        "url": "https://www.hotelwilliamgray.com/",
+        "image": "stays/hotel-william-gray.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Hôtel Nelligan",
+        "line": "On Saint-Paul. It is being renovated, so confirm it is open for April 2027.",
+        "url": "https://hotelnelligan.com/"
+      },
+      {
+        "kind": "Stay",
+        "name": "Hotel St. Paul",
+        "line": "Another Old Montréal option, a short walk from the square.",
+        "url": "https://www.hotelstpaul.com/",
+        "image": "stays/hotel-st-paul.jpg"
+      },
+      {
+        "kind": "Eat",
+        "name": "Schwartz's",
+        "line": "Smoked meat sandwiches. Go at an off hour or expect a line.",
+        "url": "https://schwartzsdeli.com/",
+        "image": "spots/schwartzs.jpg"
+      },
+      {
+        "kind": "Eat",
+        "name": "La Banquise",
+        "line": "Poutine, open 24 hours. The late-night stop.",
+        "url": "https://labanquise.com/",
+        "image": "spots/la-banquise.jpg"
+      },
+      {
+        "kind": "Eat",
+        "name": "Joe Beef",
+        "line": "The nicer dinner. Small room, so book ahead.",
+        "url": "https://joebeef.ca/",
+        "image": "spots/joe-beef.jpg"
+      },
+      {
+        "kind": "Eat",
+        "name": "Gibby's",
+        "line": "Old Montréal steakhouse that can seat a group. Book it.",
+        "url": "https://www.gibbys.com/"
+      },
+      {
+        "kind": "Do",
+        "name": "Notre-Dame Basilica",
+        "line": "Worth walking past. Go inside if you want an hour that isn’t a bar.",
+        "url": "https://www.basiliquenotredame.ca/en",
+        "image": "spots/notre-dame.jpg"
+      },
+      {
+        "kind": "Do",
+        "name": "Pub Crawl MTL",
+        "line": "Friday or Saturday night, about $41–$49. No hats, sandals, or sportswear.",
+        "url": "https://pubcrawlmtl.com/"
+      }
+    ]
+  },
+  {
+    "slug": "puerto-vallarta-hotels",
+    "number": 6,
+    "name": "Puerto Vallarta Hotel Weekend",
+    "short": "PV hotels",
+    "tier": "Mid-range value",
+    "region": "Zona Romántica, Puerto Vallarta, Mexico",
+    "nights": 3,
+    "dates": "Thu Apr 1 – Sun Apr 4, 2027",
+    "perPerson": {
+      "low": 845,
+      "high": 1855
+    },
+    "flights": "Flight, about $300–$800",
+    "passport": true,
+    "tagline": "Walk to the bars and Los Muertos Beach, no villa required.",
+    "summary": "Fly in for the beach and the bars. The houses and hotels below are the places to compare.",
+    "bestFor": "Walkable bars, beach, boat day",
+    "biggestRisk": "April rates above the quoted figures",
+    "costs": [
+      [
+        "Location",
+        "Zona Romántica, south of the Cuale River, near Los Muertos Beach",
+        ""
+      ],
+      [
+        "Stay",
+        "3 hotel rooms (2 per room), 3 nights at about $90–$180 a room per night with taxes; or a 3-bedroom condo that sleeps 6",
+        "$135–$270"
+      ],
+      [
+        "Food",
+        "Tacos and casual restaurants, about $50–$80 a day (my estimate)",
+        "$150–$240"
+      ],
+      [
+        "Boat",
+        "A shared party-boat or snorkel tour (my estimate), or a 3-hour private catamaran listed at $325 an hour, split 6 ways",
+        "$80–$165"
+      ],
+      [
+        "Activities",
+        "One tour: ATV ($80–$120) or tequila tasting ($90–$130)",
+        "$80–$130"
+      ],
+      [
+        "Nightlife",
+        "A bar crawl ($60–$80) plus bar tabs",
+        "$60–$150"
+      ],
+      [
+        "Rides and tips",
+        "Short rides in town, airport transfer (my estimate)",
+        "$40–$100"
+      ],
+      [
+        "Flights",
+        "From NYC, approximate",
+        "$300–$800"
+      ]
+    ],
+    "totalLabel": "$845–$1,855",
+    "activities": [
+      {
+        "name": "Jungle ATV tour with tequila tasting",
+        "price": "About $71–$130 per person",
+        "note": "About 15 miles through the Sierra Madre along the Cuale River, with river crossings, a jungle bar and a tequila tasting. Ride solo or share a double ATV. Hotel pickup is usually not included.",
+        "url": "https://www.expedia.com/things-to-do/puerto-vallarta-atv-tour.a2572936.activity-details",
+        "icon": "atv"
+      },
+      {
+        "name": "Cool Tours Río Cuale ATV",
+        "price": "Single about $108; doubles about $71 each",
+        "note": "Waterfall lagoon, mountain restaurant and a tequila tasting. Lunch not included.",
+        "url": "https://www.travelocity.com/es/things-to-do/null.a49934517.detalles-actividades",
+        "icon": "atv"
+      },
+      {
+        "name": "Tequila tasting tour",
+        "price": "$90–$130",
+        "note": "A good swap for the ATV if the group wants something calmer.",
+        "url": "",
+        "icon": "glass"
+      },
+      {
+        "name": "Shared party boat or private catamaran",
+        "price": "$80–$165 per person; catamaran listed at $325 an hour",
+        "note": "Humpback whale watching is included on some charters through April.",
+        "url": "",
+        "icon": "boat"
+      },
+      {
+        "name": "Bar crawl and Malecón sunset",
+        "price": "$60–$80",
+        "note": "Start in the Romantic Zone and end with a sunset walk on the Malecón.",
+        "url": "",
+        "icon": "beer"
+      }
+    ],
+    "stays": [
+      {
+        "name": "Hotel Posada de Roger",
+        "platform": "Travelocity",
+        "url": "https://www.travelocity.com/es/Zona-Romantica.d6051315.Guia-de-vacaciones",
+        "note": "Near Los Muertos Beach; showed $73 a night ($90 with taxes)."
+      },
+      {
+        "name": "Blue Chairs Beachfront Resort",
+        "platform": "Orbitz",
+        "url": "https://www.orbitz.com/Romantic-Zone-Puerto-Vallarta-Hotels-Hotels-With-Bars.0-n6051315-0-tHotelswithBars.Travel-Guide-Filter-Hotels",
+        "note": "Adults only, 3 pools and a rooftop terrace; showed $79–$123 a night."
+      },
+      {
+        "name": "Playa Los Arcos Hotel Beach Resort & Spa",
+        "platform": "Orbitz",
+        "url": "https://www.orbitz.com/Romantic-Zone-Puerto-Vallarta-Hotels-Wedding-Hotels.0-n6051315-0-tWeddingHotels.Travel-Guide-Filter-Hotels",
+        "note": "Showed $109 a night ($132 with taxes)."
+      },
+      {
+        "name": "3-bedroom, 3-bath condo near Zona Romántica nightlife",
+        "platform": "VRBO",
+        "url": "https://www.vrbo.com/2106347",
+        "note": "Short walk to the bars, heated pool; sleeps 6."
+      },
+      {
+        "name": "Casa Paraiso, oceanfront 3-bedroom on Olas Altas Beach",
+        "platform": "Airbnb",
+        "url": "https://www.airbnb.com/rooms/1204333410807144561",
+        "note": "Condo that sleeps 6."
+      },
+      {
+        "name": "3-bedroom Plaza Dorada condo",
+        "platform": "Vacasa",
+        "url": "https://www.vacasa.com/unit/1006006",
+        "note": "Condo that sleeps 6."
+      }
+    ],
+    "stayNote": "Hotel rates come from booking-site listings for other dates, so check April prices before choosing.",
+    "weekend": [
+      {
+        "day": "Thursday",
+        "plan": "Land and walk to dinner."
+      },
+      {
+        "day": "Friday",
+        "plan": "ATV or tequila tour, then a bar crawl."
+      },
+      {
+        "day": "Saturday",
+        "plan": "Boat day and a Malecón sunset."
+      },
+      {
+        "day": "Sunday",
+        "plan": "Late breakfast on the beach and fly home."
+      }
+    ],
+    "watchOuts": [
+      "Book the 3 rooms together on one floor, and an adults-only hotel suits a bachelor group.",
+      "April is peak season, so rates can run above the figures quoted on those pages.",
+      "Everyone needs a valid passport."
+    ],
+    "sources": [
+      {
+        "title": "Bridesmaid for Hire: Puerto Vallarta guide",
+        "url": "https://bridesmaidforhire.com/?p=24741"
+      },
+      {
+        "title": "Travelocity: Romantic Zone",
+        "url": "https://www.travelocity.com/es/Zona-Romantica.d6051315.Guia-de-vacaciones"
+      },
+      {
+        "title": "Orbitz: Romantic Zone hotels with bars",
+        "url": "https://www.orbitz.com/Romantic-Zone-Puerto-Vallarta-Hotels-Hotels-With-Bars.0-n6051315-0-tHotelswithBars.Travel-Guide-Filter-Hotels"
+      },
+      {
+        "title": "Orbitz: Romantic Zone hotels with wedding venues",
+        "url": "https://www.orbitz.com/Romantic-Zone-Puerto-Vallarta-Hotels-Wedding-Hotels.0-n6051315-0-tWeddingHotels.Travel-Guide-Filter-Hotels"
+      }
+    ],
+    "heroCaption": "Playa Los Arcos, in the Zona Romántica.",
+    "places": [
+      {
+        "kind": "Stay",
+        "name": "Casa Mamasita",
+        "line": "Romantic Zone. 4-bedroom villa.",
+        "url": "https://www.airbnb.com/rooms/4258749?adults=6&check_in=2027-04-01&check_out=2027-04-04",
+        "image": "stays/casa-mamasita.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Old Vallarta casa",
+        "line": "Staffed house in Old Vallarta. 3 bedrooms and rooftop views.",
+        "url": "https://www.airbnb.com/rooms/1004221?adults=6&check_in=2027-04-01&check_out=2027-04-04",
+        "image": "stays/old-vallarta-casa.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Casa del Cerro",
+        "line": "Puerto Vallarta. 4 bedrooms and a balcony over the bay.",
+        "url": "https://www.airbnb.com/rooms/1791212386520366849?adults=6&check_in=2027-04-01&check_out=2027-04-04",
+        "image": "stays/casa-del-cerro.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "House in Las Jarretaderas",
+        "line": "4 bedrooms, about 5 minutes from Vidanta World. North of town, in Nuevo Vallarta.",
+        "url": "https://www.airbnb.com/rooms/1681408593466877876?adults=6&check_in=2027-04-01&check_out=2027-04-04",
+        "image": "stays/house-in-las-jarretaderas.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Playa Los Arcos",
+        "line": "Beachfront hotel on Olas Altas. Two to a room. All-inclusive is optional.",
+        "url": "https://www.playalosarcos.com/",
+        "image": "spots/los-arcos.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Posada de Roger",
+        "line": "Simpler and cheaper, a few blocks off the beach.",
+        "url": "https://www.hotelposadaderoger.com/",
+        "image": "stays/posada-de-roger.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "3-bedroom condo",
+        "line": "Sleeps 6, short walk to the bars, heated pool.",
+        "url": "https://www.vrbo.com/2106347",
+        "image": "stays/3-bedroom-condo.jpg"
+      },
+      {
+        "kind": "Eat",
+        "name": "La Palapa",
+        "line": "Oceanfront on Los Muertos. The obvious group dinner.",
+        "url": "https://www.lapalapapv.com/"
+      },
+      {
+        "kind": "Do",
+        "name": "Jungle ATV and tequila",
+        "line": "About $71–$130 a person. River crossings, a jungle bar, and a tasting.",
+        "url": "https://www.expedia.com/things-to-do/puerto-vallarta-atv-tour.a2572936.activity-details"
+      }
+    ],
+    "stayLead": "Open each listing and compare. Links are set for 6 people, Thu Apr 1–Sun Apr 4, 2027."
+  },
+  {
+    "slug": "costa-rica",
+    "number": 5,
+    "name": "Costa Rica Surf & Adventure",
+    "short": "Costa Rica",
+    "tier": "Mid-range adventure",
+    "region": "Jacó or Tamarindo, Costa Rica",
+    "nights": 3,
+    "dates": "Thu Apr 1 – Sun Apr 4, 2027",
+    "perPerson": {
+      "low": 980,
+      "high": 2220
+    },
+    "flights": "Direct, about 5 hours; $350–$700",
+    "passport": true,
+    "tagline": "ATVs, ziplines, a surf lesson and a fishing or boat day.",
+    "summary": "Fly into San José. Villa options are in Savegre, the Osa Peninsula, and Santa Teresa, with a few Jacó houses if you want the town closer to the airport.",
+    "bestFor": "ATVs, ziplines, surf, fishing",
+    "biggestRisk": "Thin price data, transfers between towns",
+    "costs": [
+      [
+        "Location",
+        "Jacó for nightlife, or Tamarindo for a surf-town feel (fly into Liberia)",
+        ""
+      ],
+      [
+        "Stay",
+        "3 nights in a villa with a pool that sleeps 6–8, about $500–$1,200 a night (my estimate)",
+        "$250–$600"
+      ],
+      [
+        "Food and drinks",
+        "Groceries, dinners out and bar tabs (my estimate)",
+        "$120–$270"
+      ],
+      [
+        "Activities",
+        "ATV and zipline combo from $120; add a surf lesson and a share of a fishing or boat charter (partly my estimate)",
+        "$150–$350"
+      ],
+      [
+        "Nightlife",
+        "Jacó or Tamarindo bars (my estimate)",
+        "$50–$150"
+      ],
+      [
+        "Transfers and tips",
+        "Private van from the airport, drivers and guides (my estimate)",
+        "$60–$150"
+      ],
+      [
+        "Flights",
+        "From NYC, my estimate",
+        "$350–$700"
+      ]
+    ],
+    "totalLabel": "$980–$2,220",
+    "activities": [
+      {
+        "name": "ATV + zipline + waterfall + rainforest lunch combo",
+        "price": "Check current price (combo from about $120)",
+        "note": "A day trip from Jacó and Los Sueños: zip lines, a 4-hour ATV ride to waterfalls, and a traditional lunch in the rainforest.",
+        "url": "https://www.aaa.com/tripcanvas/thing-to-do/atv-zipline-waterfall-rainforest-lunch-combo-34495P6",
+        "icon": "atv"
+      },
+      {
+        "name": "Surf lesson on Jacó Beach",
+        "price": "From about $88 per person (a 2022 price sheet)",
+        "note": "Typically includes board, rash guard and a bilingual instructor. A 2-hour lesson with an ISA-certified instructor is also listed on Airbnb Experiences.",
+        "url": "https://www.airbnb.com/experiences/3288577",
+        "icon": "surf"
+      },
+      {
+        "name": "Jacó adventure tour guide",
+        "price": "Varies",
+        "note": "Adventure Tours Costa Rica runs ATV, zipline, surf and fishing trips out of Jacó. Their guide covers all four.",
+        "url": "https://www.adventuretourscostarica.com/blog/top-5-adventure-tours-in-jac%C3%B3-costa-rica-the-ultimate-guide",
+        "icon": "map"
+      },
+      {
+        "name": "Sport fishing or boat charter",
+        "price": "Share of a charter, partly my estimate",
+        "note": "Sailfish fishing peaks January through April.",
+        "url": "",
+        "icon": "boat"
+      },
+      {
+        "name": "Jacó nightlife",
+        "price": "$50–$150 per person",
+        "note": "Bars and late nights in Jacó, or a quieter surf-town scene in Tamarindo.",
+        "url": "",
+        "icon": "beer"
+      }
+    ],
+    "stays": [
+      {
+        "name": "Casa Del Sol, 3-bedroom villa with private pool",
+        "platform": "Airbnb",
+        "url": "https://airbnb.ca/h/KCG-CasaDelSol",
+        "note": "Minutes from the beach."
+      },
+      {
+        "name": "Casa Tortuga with pool and fire pit",
+        "platform": "Airbnb",
+        "url": "https://www.airbnb.com/rooms/13115440",
+        "note": "10-minute walk to the beach and surf."
+      },
+      {
+        "name": "Modern tropical home with pool, walk to the beach",
+        "platform": "Airbnb",
+        "url": "https://airbnb.com/h/jacopoolhouse",
+        "note": "3 bedrooms, 3.5 baths."
+      },
+      {
+        "name": "Tropical Paradise 3-bedroom villa with beachfront pool",
+        "platform": "VRBO",
+        "url": "https://www.vrbo.com/en-sg/p430735vb",
+        "note": "Hot tub, beach view."
+      },
+      {
+        "name": "Ciudad del Mar villa with private pool",
+        "platform": "Vacasa",
+        "url": "https://www.vacasa.com/unit/1008219",
+        "note": "Max 6 guests."
+      }
+    ],
+    "stayNote": "3-bedroom Jacó homes that sleep 6; nightly rates weren't shown on the pages found.",
+    "weekend": [
+      {
+        "day": "Thursday",
+        "plan": "Arrive and transfer to Jacó."
+      },
+      {
+        "day": "Friday",
+        "plan": "ATVs, ziplines and a surf lesson."
+      },
+      {
+        "day": "Saturday",
+        "plan": "Fishing or a boat charter, then Jacó nightlife."
+      },
+      {
+        "day": "Sunday",
+        "plan": "Beach morning and the flight home."
+      }
+    ],
+    "watchOuts": [
+      "December through April is dry season, with the most reliable weather and the highest prices.",
+      "Holy Week ends with Easter on March 28, so April 2–4 falls just after the busiest local travel week.",
+      "Everyone needs a valid passport. Most of the numbers here are my estimates, because the guides I found gave few Costa Rica prices.",
+      "Jacó's beach has a reputation for dangerous riptides, so take the surf lesson seriously and swim near a lifeguard.",
+      "The newer villa links are not in Jacó. Savegre is a few hours from San José. The Osa Peninsula and Santa Teresa are much longer transfers."
+    ],
+    "sources": [
+      {
+        "title": "Mantripping: Costa Rica guide",
+        "url": "https://mantripping.com/international/costa-rica.html"
+      },
+      {
+        "title": "Groomsday: Jacó guide",
+        "url": "https://groomsday.com/blogs/guides/jaco-costa-rica-bachelor-party"
+      },
+      {
+        "title": "AAA TripCanvas: ATV and zipline combo",
+        "url": "https://www.aaa.com/tripcanvas/thing-to-do/atv-%2B-zipline-combo-tour-from-tamarindo-or-conchal-144991P19"
+      },
+      {
+        "title": "Frommer's: Jacó active pursuits (riptide warning)",
+        "url": "https://www.frommers.com/destinations/playa-de-jaco/active-pursuits/"
+      },
+      {
+        "title": "The Plunge: Jacó distance from San José",
+        "url": "https://theplunge.com/?p=80811"
+      }
+    ],
+    "heroCaption": "Jacó Beach, Costa Rica.",
+    "places": [
+      {
+        "kind": "Stay",
+        "name": "Casa Cali",
+        "line": "Savegre. 4 bedrooms, pool, ocean view.",
+        "url": "https://www.airbnb.com/rooms/1801689667787105256?adults=6&check_in=2027-04-01&check_out=2027-04-04",
+        "image": "stays/casa-cali.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Casa Arbol",
+        "line": "Savegre. 4-bedroom villa with a pool.",
+        "url": "https://www.airbnb.com/rooms/1687138615423116262?adults=6&check_in=2027-04-01&check_out=2027-04-04",
+        "image": "stays/casa-arbol.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Panoramic villa, Osa",
+        "line": "Osa Peninsula. 4 suites, pool, and a jacuzzi.",
+        "url": "https://www.airbnb.com/rooms/1614093301549242273?adults=6&check_in=2027-04-01&check_out=2027-04-04",
+        "image": "stays/panoramic-villa-osa.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Villa Amapola",
+        "line": "Osa Peninsula. 3 bedrooms and a private pool.",
+        "url": "https://www.airbnb.com/rooms/1734926981924767226?adults=6&check_in=2027-04-01&check_out=2027-04-04",
+        "image": "stays/villa-amapola.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Villa Lasai",
+        "line": "Santa Teresa. 3-bedroom villa.",
+        "url": "https://www.airbnb.com/rooms/690644261978612142?adults=6&check_in=2027-04-01&check_out=2027-04-04",
+        "image": "stays/villa-lasai.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Jacó from the air",
+        "line": "Jacó, if you want nightlife closer to San José. Not where the villas above are.",
+        "url": "https://www.google.com/maps/search/?api=1&query=Jaco+Beach+Costa+Rica",
+        "image": "spots/jaco-beach.jpg",
+        "imageNote": "The town, not a specific house."
+      },
+      {
+        "kind": "Stay",
+        "name": "Casa Del Sol",
+        "line": "3-bedroom villa with a private pool, minutes from the beach.",
+        "url": "https://airbnb.ca/h/KCG-CasaDelSol",
+        "image": "stays/casa-del-sol.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Casa Tortuga",
+        "line": "Pool and fire pit, about a 10-minute walk to the surf.",
+        "url": "https://www.airbnb.com/rooms/13115440",
+        "image": "stays/casa-tortuga.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Jacó pool house",
+        "line": "3 bedrooms, 3.5 baths, walk to the beach.",
+        "url": "https://airbnb.com/h/jacopoolhouse",
+        "image": "stays/jac-pool-house.jpg"
+      },
+      {
+        "kind": "Do",
+        "name": "Zipline",
+        "line": "A canopy tour in Costa Rica. Book one that leaves from Jacó.",
+        "url": "https://www.adventuretourscostarica.com/",
+        "image": "spots/zipline-cr.jpg",
+        "imageNote": "A Costa Rica canopy tour, not a specific Jacó course."
+      },
+      {
+        "kind": "Do",
+        "name": "Surf lesson",
+        "line": "From about $88, with a board and an instructor. The beach has serious riptides.",
+        "url": "https://www.airbnb.com/experiences/3288577"
+      }
+    ],
+    "stayLead": "Open each listing and compare. Links are set for 6 people, Thu Apr 1–Sun Apr 4, 2027."
+  },
+  {
+    "slug": "puerto-vallarta-villa",
+    "number": 4,
+    "name": "Puerto Vallarta Villa Weekend",
+    "short": "PV villa",
+    "tier": "Splurge",
+    "region": "Conchas Chinas, Puerto Vallarta, Mexico",
+    "nights": 3,
+    "dates": "Thu Apr 1 – Sun Apr 4, 2027",
+    "perPerson": {
+      "low": 1495,
+      "high": 3100
+    },
+    "flights": "Flight, about $300–$800",
+    "passport": true,
+    "tagline": "A staffed villa, a private boat day and nights out in the Romantic Zone.",
+    "summary": "A staffed villa south of town, one boat day, and nights out in the Romantic Zone.",
+    "bestFor": "Villa chef, boat day, town nightlife",
+    "biggestRisk": "Some villas refuse bachelor groups",
+    "costs": [
+      [
+        "Location",
+        "Conchas Chinas or the south shore, about 10 minutes from the Romantic Zone and downtown",
+        ""
+      ],
+      [
+        "Stay",
+        "3 nights in a 3–4 bedroom villa with staff, about $600–$1,500 a night (my estimate; 6–8 bedroom villas run $800–$2,000)",
+        "$300–$750"
+      ],
+      [
+        "Private chef",
+        "3 days at $300–$500 a day",
+        "$150–$250"
+      ],
+      [
+        "Groceries, drinks, a dinner out",
+        "Groceries and drinks are billed at cost; one villa suggests budgeting $50–$60 per person a day",
+        "$150–$250"
+      ],
+      [
+        "Boat day",
+        "4-hour private 48 ft party yacht, about $1,600–$1,800 for up to 20 guests, split 6 ways",
+        "$265–$300"
+      ],
+      [
+        "Activities",
+        "ATV jungle tour ($80–$120) and a tequila tasting tour ($90–$130)",
+        "$170–$250"
+      ],
+      [
+        "Nightlife",
+        "A bar crawl ($60–$80) up to a VIP club package ($150–$300)",
+        "$60–$300"
+      ],
+      [
+        "Transfers and tips",
+        "Airport transfer, rides, villa staff (one villa suggests $20 per person a day)",
+        "$100–$200"
+      ],
+      [
+        "Flights",
+        "From NYC, approximate",
+        "$300–$800"
+      ]
+    ],
+    "totalLabel": "$1,495–$3,100",
+    "activities": [
+      {
+        "name": "Private 48 ft party yacht",
+        "price": "About $1,600–$1,800 for up to 20 guests; $265–$300 each at 6",
+        "note": "A 4-hour private charter. Humpback whale watching is included on some charters through April.",
+        "url": "https://www.sailo.com/boats/Puerto_Vallarta_Mexico/Motor/rental_boat_130826/",
+        "icon": "boat"
+      },
+      {
+        "name": "Same yacht on Samboat",
+        "price": "Compare listings",
+        "note": "A second listing of a 48 ft party yacht to compare price and terms.",
+        "url": "https://www.samboat.com/boat-rental/puerto-vallarta/motor-boat/221689",
+        "icon": "boat"
+      },
+      {
+        "name": "ATV jungle tour with tequila tasting",
+        "price": "$80–$120 (listings run about $71–$130)",
+        "note": "About 15 miles through the Sierra Madre and along the Cuale River. For a group of six, a RZR 4-seater is also an option on some operators.",
+        "url": "https://www.expedia.com/things-to-do/puerto-vallarta-atv-tour.a2572936.activity-details",
+        "icon": "atv"
+      },
+      {
+        "name": "Tequila tasting tour",
+        "price": "$90–$130",
+        "note": "A calmer second tour for the Friday or Saturday.",
+        "url": "",
+        "icon": "glass"
+      },
+      {
+        "name": "Romantic Zone bar crawl or VIP club package",
+        "price": "$60–$80 up to $150–$300",
+        "note": "Scale the night to the group's budget.",
+        "url": "",
+        "icon": "beer"
+      }
+    ],
+    "stays": [
+      {
+        "name": "Villa Ventura, fully staffed, private pool and beach",
+        "platform": "Travelocity",
+        "url": "https://www.travelocity.com/Puerto-Vallarta-Hotels-Luxury.h82768583.Hotel-Information",
+        "note": "Sleeps 16, groceries billed at cost, suggests a $20 per person per day tip."
+      },
+      {
+        "name": "Chic Party Villa with Big Personality for Groups",
+        "platform": "Marriott Homes & Villas",
+        "url": "https://homes-and-villas.marriott.com/en/properties/40353568-puerto-vallarta-chic-party-villa-with-big-personality-for-groups",
+        "note": "Search listing; read the group terms closely."
+      },
+      {
+        "name": "Nemi Eco Villa with chef",
+        "platform": "Airbnb",
+        "url": "https://www.airbnb.com/rooms/46546847",
+        "note": "6 bedrooms with ocean views."
+      },
+      {
+        "name": "Vestrella penthouse, 3 bedrooms, ocean views, pool and hot tub",
+        "platform": "VRBO",
+        "url": "https://www.vrbo.com/en-sg/p4767757vb",
+        "note": "Sleeps 6, rated 10 out of 10, walk to the Romantic Zone; no staff."
+      }
+    ],
+    "stayNote": "Most staffed villas found sleep 12–16 or more, so ask the owner for a price for 6, or choose a luxury condo.",
+    "weekend": [
+      {
+        "day": "Thursday",
+        "plan": "Arrive and have a chef dinner."
+      },
+      {
+        "day": "Friday",
+        "plan": "ATV or tequila tour and Romantic Zone nightlife."
+      },
+      {
+        "day": "Saturday",
+        "plan": "Private boat day and a villa dinner."
+      },
+      {
+        "day": "Sunday",
+        "plan": "Brunch and the flight home."
+      }
+    ],
+    "watchOuts": [
+      "Some villa owners refuse bachelor groups; one large listing says \"No Student or Bachelor Party Type Groups.\" Ask before you pay a deposit.",
+      "Spring is peak season at 75–85°F with minimal rain, and guides suggest booking 60–90 days ahead.",
+      "Everyone needs a valid passport."
+    ],
+    "sources": [
+      {
+        "title": "Bridesmaid for Hire: Puerto Vallarta guide",
+        "url": "https://bridesmaidforhire.com/?p=24741"
+      },
+      {
+        "title": "Sailo: 48 ft party yacht",
+        "url": "https://www.sailo.com/boats/Puerto_Vallarta_Mexico/Motor/rental_boat_130826/"
+      },
+      {
+        "title": "Samboat: 48 ft party yacht",
+        "url": "https://www.samboat.com/boat-rental/puerto-vallarta/motor-boat/221689"
+      },
+      {
+        "title": "Villa Ventura on Travelocity",
+        "url": "https://www.travelocity.com/Puerto-Vallarta-Hotels-Luxury.h82768583.Hotel-Information"
+      }
+    ],
+    "heroCaption": "Playa Los Arcos, where you would go out. Most villas are a short ride south of here.",
+    "places": [
+      {
+        "kind": "Stay",
+        "name": "Casa Mamasita",
+        "line": "Romantic Zone. 4-bedroom villa.",
+        "url": "https://www.airbnb.com/rooms/4258749?adults=6&check_in=2027-04-01&check_out=2027-04-04",
+        "image": "stays/casa-mamasita.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Old Vallarta casa",
+        "line": "Staffed house in Old Vallarta. 3 bedrooms and rooftop views.",
+        "url": "https://www.airbnb.com/rooms/1004221?adults=6&check_in=2027-04-01&check_out=2027-04-04",
+        "image": "stays/old-vallarta-casa.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Casa del Cerro",
+        "line": "Puerto Vallarta. 4 bedrooms and a balcony over the bay.",
+        "url": "https://www.airbnb.com/rooms/1791212386520366849?adults=6&check_in=2027-04-01&check_out=2027-04-04",
+        "image": "stays/casa-del-cerro.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "House in Las Jarretaderas",
+        "line": "4 bedrooms, about 5 minutes from Vidanta World. North of town, in Nuevo Vallarta.",
+        "url": "https://www.airbnb.com/rooms/1681408593466877876?adults=6&check_in=2027-04-01&check_out=2027-04-04",
+        "image": "stays/house-in-las-jarretaderas.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Villa Ventura",
+        "line": "Fully staffed, private pool and beach. It sleeps 16, so ask for a price for 6.",
+        "url": "https://www.travelocity.com/Puerto-Vallarta-Hotels-Luxury.h82768583.Hotel-Information"
+      },
+      {
+        "kind": "Stay",
+        "name": "Nemi Eco Villa",
+        "line": "6 bedrooms with ocean views and a chef.",
+        "url": "https://www.airbnb.com/rooms/46546847",
+        "image": "stays/nemi-eco-villa.jpg"
+      },
+      {
+        "kind": "Stay",
+        "name": "Vestrella penthouse",
+        "line": "3 bedrooms, pool and hot tub, walk to the Romantic Zone. No staff.",
+        "url": "https://www.vrbo.com/en-sg/p4767757vb",
+        "image": "stays/vestrella-penthouse.jpg"
+      },
+      {
+        "kind": "Do",
+        "name": "Playa Los Arcos",
+        "line": "Beachfront hotel and the center of a night out. About 10 minutes from the villas.",
+        "url": "https://www.playalosarcos.com/",
+        "image": "spots/los-arcos.jpg"
+      },
+      {
+        "kind": "Do",
+        "name": "Private boat",
+        "line": "A 48 ft party yacht, about $1,600–$1,800 for the boat. Whale season runs through April.",
+        "url": "https://www.sailo.com/boats/Puerto_Vallarta_Mexico/Motor/rental_boat_130826/"
+      },
+      {
+        "kind": "Eat",
+        "name": "La Palapa",
+        "line": "Oceanfront dinner on Los Muertos when you don’t want the chef.",
+        "url": "https://www.lapalapapv.com/"
+      }
+    ],
+    "stayLead": "Open each listing and compare. Links are set for 6 people, Thu Apr 1–Sun Apr 4, 2027."
+  },
+  {
+    "slug": "cabo-villa",
+    "number": 3,
+    "name": "Cabo Villa with a Chef and a Boat Day",
+    "short": "Cabo",
+    "tier": "Splurge",
+    "region": "Cabo San Lucas / Pedregal, Mexico",
+    "nights": 3,
+    "dates": "Thu Apr 1 – Sun Apr 4, 2027",
+    "perPerson": {
+      "low": 1550,
+      "high": 3550
+    },
+    "flights": "Flight, about $300–$800",
+    "passport": true,
+    "tagline": "A private villa, a chef, a boat past the Arch and the marina strip at night.",
+    "summary": "A private villa, a boat out to the Arch, and a night around the marina.",
+    "bestFor": "Pool, boat day, private chef",
+    "biggestRisk": "Cost, villa minimums, peak-season availability",
+    "costs": [
+      [
+        "Location",
+        "Cabo San Lucas or the Pedregal area, private villa with pool",
+        ""
+      ],
+      [
+        "Stay",
+        "3 nights in a mid-range villa at $900–$2,500 a night",
+        "$450–$1,250"
+      ],
+      [
+        "Private chef",
+        "3 dinners at roughly $85–$120 per person each, plus groceries",
+        "$250–$360"
+      ],
+      [
+        "Other food and drinks",
+        "Lunches, bar stocking, a couple of restaurant dinners",
+        "$150–$300"
+      ],
+      [
+        "Boat day",
+        "Private charter past the Arch and the beaches, split 6 ways (my estimate)",
+        "$150–$300"
+      ],
+      [
+        "Nightlife",
+        "Marina bars and clubs; VIP table split 6 ways",
+        "$150–$300"
+      ],
+      [
+        "Transfers and tips",
+        "Airport transfers, villa staff and drivers",
+        "$100–$240"
+      ],
+      [
+        "Flights",
+        "From NYC, approximate",
+        "$300–$800"
+      ]
+    ],
+    "totalLabel": "$1,550–$3,550",
+    "activities": [
+      {
+        "name": "Private boat day past the Arch",
+        "price": "$150–$300 per person (my estimate)",
+        "note": "Private charter along the coast and beaches, then a beach club.",
+        "url": "",
+        "icon": "boat"
+      },
+      {
+        "name": "El Squid Roe",
+        "price": "Typical cover about $20; open-bar passes listed from about $135 for 2 hours",
+        "note": "A three-story venue with five bars, open since 1989, in the downtown nightlife district. Expect a 20–40 minute wait on busy nights.",
+        "url": "https://discotech.me/los-cabos/el-squid-roe/",
+        "icon": "party"
+      },
+      {
+        "name": "Mandala Los Cabos",
+        "price": "Check cover and bottle service",
+        "note": "Next door to El Squid Roe, open 8 PM to 5 AM, more of a traditional club with international DJs. Easy to do both in a night.",
+        "url": "https://discotech.me/los-cabos/mandala/",
+        "icon": "party"
+      },
+      {
+        "name": "Los Cabos nightlife overview",
+        "price": "Free to read",
+        "note": "The official tourism guide to Cabo Wabo Cantina, El Squid Roe and the marina strip.",
+        "url": "https://www.visitloscabos.travel/things-to-do/nightlife-and-clubs/",
+        "icon": "map"
+      },
+      {
+        "name": "Deep-sea fishing, ATVs or golf",
+        "price": "Varies",
+        "note": "Pick one daytime activity for Saturday.",
+        "url": "",
+        "icon": "fish"
+      }
+    ],
+    "stays": [
+      {
+        "name": "Villa Bashert with chef, mixologist and staff",
+        "platform": "VRBO",
+        "url": "https://www.vrbo.com/en-sg/p4535671vb",
+        "note": "Sleeps 8, 3 minutes from Marina Del Rey."
+      },
+      {
+        "name": "Villa Besame, Pedregal",
+        "platform": "Airbnb",
+        "url": "https://www.airbnb.ca/rooms/27227392",
+        "note": "8 guests; the host arranges chef services, spa treatments and activities."
+      },
+      {
+        "name": "Villa Nazar, Pedregal",
+        "platform": "VRBO",
+        "url": "https://www.vrbo.com/3871240",
+        "note": "Private pool and hot tub."
+      },
+      {
+        "name": "Villa del Mar at Rancho San Lucas",
+        "platform": "VRBO",
+        "url": "https://www.vrbo.com/en-gb/p4338907vb",
+        "note": "A rental car is recommended."
+      }
+    ],
+    "stayNote": "4-bedroom villas that sleep 8; nightly rates weren't shown on these pages, so confirm staff, minimums and renter age. Minimums vary: one 4-bedroom villa requires a 7-night minimum (vrbo.com/1792421), and another sets a minimum renter age of 30.",
+    "weekend": [
+      {
+        "day": "Thursday",
+        "plan": "Arrive and have a chef dinner at the villa."
+      },
+      {
+        "day": "Friday",
+        "plan": "Private boat past the Arch and a beach club."
+      },
+      {
+        "day": "Saturday",
+        "plan": "Fishing or ATVs, then the marina bars."
+      },
+      {
+        "day": "Sunday",
+        "plan": "Brunch and the flight home."
+      }
+    ],
+    "watchOuts": [
+      "Everyone needs a valid passport, and flights cost the most of the three flying options.",
+      "January through May is peak season, so villas and boats book up early. Guides commonly describe a 50% deposit at booking and the balance 30–60 days before arrival.",
+      "Tipping villa staff at 15–20% of the rental is common. If the group does that, budget toward the high end of the villa range."
+    ],
+    "sources": [
+      {
+        "title": "Two Travel: Cabo guide",
+        "url": "https://two.travel/bachelors/cabo-bachelor-party-guide/"
+      },
+      {
+        "title": "Mobocabo private chef on Let's Batch",
+        "url": "https://letsbatch.com/experiences/531903fe-8a0d-4d45-b200-c3dfa5865132"
+      },
+      {
+        "title": "Bridesmaid for Hire: Cabo guide (minimums, deposits, tipping)",
+        "url": "https://bridesmaidforhire.com/?p=23994"
+      },
+      {
+        "title": "Discotech: El Squid Roe",
+        "url": "https://discotech.me/los-cabos/el-squid-roe/"
+      },
+      {
+        "title": "Discotech: Mandala",
+        "url": "https://discotech.me/los-cabos/mandala/"
+      }
+    ],
+    "heroCaption": "El Arco, Cabo San Lucas.",
+    "places": [
+      {
+        "kind": "Stay",
+        "name": "Villa Bashert",
+        "line": "Chef, mixologist, and staff. Sleeps 8, about 3 minutes from the marina.",
+        "url": "https://www.vrbo.com/en-sg/p4535671vb"
+      },
+      {
+        "kind": "Stay",
+        "name": "Villa Besame",
+        "line": "Pedregal. Sleeps 8. The host arranges a chef.",
+        "url": "https://www.airbnb.ca/rooms/27227392"
+      },
+      {
+        "kind": "Stay",
+        "name": "Villa Nazar",
+        "line": "Pedregal. Private pool and hot tub.",
+        "url": "https://www.vrbo.com/3871240",
+        "image": "stays/villa-nazar.jpg"
+      },
+      {
+        "kind": "Do",
+        "name": "El Arco",
+        "line": "The boat day. Land’s End, the arch, and the beaches past it.",
+        "url": "https://www.google.com/maps/search/?api=1&query=El+Arco+de+Cabo+San+Lucas",
+        "image": "spots/el-arco.jpg"
+      },
+      {
+        "kind": "Do",
+        "name": "The marina",
+        "line": "Where the boats leave, and where the bars are afterward.",
+        "url": "https://www.google.com/maps/search/?api=1&query=Marina+Cabo+San+Lucas",
+        "image": "spots/marina-cabo.jpg"
+      },
+      {
+        "kind": "Eat",
+        "name": "Cabo Wabo",
+        "line": "The cantina on the marina strip. Food, a band, and the obvious group stop.",
+        "url": "https://www.cabowabo.com/",
+        "image": "spots/cabo-wabo.jpg"
+      },
+      {
+        "kind": "Eat",
+        "name": "Edith's",
+        "line": "A sit-down dinner in Cabo San Lucas if you want a night out of the villa.",
+        "url": "https://edithscabo.com/"
+      }
+    ]
+  }
+]

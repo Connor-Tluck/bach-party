@@ -1,0 +1,184 @@
+{
+  "title": "Bachelor Party 2027",
+  "dates": "Fri Apr 2 – Sun Apr 4, 2027",
+  "asOf": "Nov 27, 2026",
+  "intro": "Six guys, three days, about 18 weeks out. Six plans from a drive-to cabin to a Cabo villa. Pick a tier, confirm dates and lock lodging by mid-January.",
+  "dateNote": "That weekend avoids Easter weekend (Easter Sunday is March 28, 2027) and the NCAA tournament regional rounds (March 25–28), both of which push travel and Vegas-style prices up.",
+  "snapshot": [
+    [
+      "Group size",
+      "6: Alex, Connor, Collin + 3 of Collin's friends"
+    ],
+    [
+      "Guest of honor",
+      "TBD"
+    ],
+    [
+      "Length",
+      "3 days, Fri–Sun (2 nights). Starting Thursday adds a third night"
+    ],
+    [
+      "Target dates",
+      "Fri Apr 2 – Sun Apr 4, 2027"
+    ],
+    [
+      "Backup dates",
+      "Fri Mar 19 – Sun Mar 21, or Fri Apr 9 – Sun Apr 11"
+    ],
+    [
+      "Booking window",
+      "Lock lodging by mid-January; book flights as soon as the destination is picked"
+    ],
+    [
+      "Cost basis",
+      "Per person, 6 people splitting lodging. Flights are shown separately because home cities aren't set yet"
+    ]
+  ],
+  "crew": [
+    {
+      "name": "Alex",
+      "city": "Brooklyn, NY",
+      "passport": "",
+      "budget": "",
+      "notes": ""
+    },
+    {
+      "name": "Connor",
+      "city": "Brooklyn, NY",
+      "passport": "",
+      "budget": "",
+      "notes": ""
+    },
+    {
+      "name": "Collin",
+      "city": "",
+      "passport": "",
+      "budget": "",
+      "notes": ""
+    },
+    {
+      "name": "Collin's friend 1",
+      "city": "",
+      "passport": "",
+      "budget": "",
+      "notes": ""
+    },
+    {
+      "name": "Collin's friend 2",
+      "city": "",
+      "passport": "",
+      "budget": "",
+      "notes": ""
+    },
+    {
+      "name": "Collin's friend 3",
+      "city": "",
+      "passport": "",
+      "budget": "",
+      "notes": ""
+    }
+  ],
+  "budgetNote": "Cabo, both Puerto Vallarta plans and Costa Rica use three nights (Thu–Sun), because villas commonly require a 3-night minimum and the flights are longer. These are estimates built from the sources listed on each page. Cabin rates, NYC flight prices, most Costa Rica line items and the food, nightlife and transfer lines in the Puerto Vallarta hotel and Montréal plans are my approximations, not quotes, so treat them as planning ranges until real listings are pulled for April 2.",
+  "tierOrder": [
+    "catskills-cabin",
+    "montreal-weekend",
+    "puerto-vallarta-hotels",
+    "costa-rica",
+    "puerto-vallarta-villa",
+    "cabo-villa"
+  ],
+  "compareIntro": "The cabin and Montréal are the easiest on wallets and logistics. Cabo, Puerto Vallarta, and Costa Rica are the trips away, from Puerto Vallarta hotels at the low end to a Cabo villa at the top, with Costa Rica the most active. The right one depends mostly on the group's budget ceiling and who needs a passport.",
+  "compareGetting": {
+    "catskills-cabin": "Drive",
+    "montreal-weekend": "Drive, about 6 hours; passport",
+    "puerto-vallarta-hotels": "Flight; passport",
+    "costa-rica": "Direct flight, about 5 hours; passport",
+    "puerto-vallarta-villa": "Flight; passport",
+    "cabo-villa": "Flight; passport"
+  },
+  "vegas": "Also worth pricing: Las Vegas. Pool season runs roughly March through October, and one guide puts a weekend at $500–$1,500 per person for 2–3 nights before flights ($800–$1,200 mid-range). Add resort fees of $45–$60 per room per night, and dayclub covers of about $40–$120 and nightclub covers of $50–$150 for men.",
+  "questions": [
+    "Who is the guest of honor, and what would he actually want to do?",
+    "What is each person's real budget ceiling, and is anyone out above $1,500?",
+    "Where is Collin and each of his friends flying from?",
+    "Does everyone have a passport valid through April 2027?",
+    "Is Fri Apr 2 – Sun Apr 4 workable, or do we need one of the backup weekends?"
+  ],
+  "nextStepsIntro": "Pick the tier and confirm dates by mid-December, so lodging is booked before the holidays and flights go in by mid-January.",
+  "nextSteps": [
+    [
+      "Fri Dec 4",
+      "Add the three friends' names, home cities and budget ceilings to the crew list"
+    ],
+    [
+      "Fri Dec 4",
+      "Confirm the guest of honor and what he wants"
+    ],
+    [
+      "Fri Dec 11",
+      "Group vote on tier and weekend"
+    ],
+    [
+      "Fri Dec 18",
+      "Pull live lodging prices for the chosen weekend and collect deposits"
+    ],
+    [
+      "Fri Jan 8",
+      "Book lodging"
+    ],
+    [
+      "Fri Jan 15",
+      "Book flights if the pick is Costa Rica, Puerto Vallarta or Cabo"
+    ],
+    [
+      "Fri Feb 26",
+      "Reserve activities, boat or party bus, and dinners"
+    ],
+    [
+      "Fri Mar 19",
+      "Final payments and a shared itinerary"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Two Travel Cabo guide",
+      "note": "Cabo budget tiers, villa rates, flights and peak season",
+      "url": "https://two.travel/bachelors/cabo-bachelor-party-guide/"
+    },
+    {
+      "title": "The Better Vacation",
+      "note": "Las Vegas costs and fees",
+      "url": "https://thebettervacation.com/las-vegas/las-vegas-bachelorette-party/"
+    },
+    {
+      "title": "Bridesmaid for Hire: Puerto Vallarta guide",
+      "note": "Puerto Vallarta flights, villa and activity costs, and season",
+      "url": "https://bridesmaidforhire.com/?p=24741"
+    },
+    {
+      "title": "Bridesmaid for Hire: Cabo guide",
+      "note": "Cabo villa minimum stay, deposit and tipping (search result, not opened)",
+      "url": "https://bridesmaidforhire.com/?p=23994"
+    },
+    {
+      "title": "Mantripping: Costa Rica",
+      "note": "Costa Rica daily budget, dry season and flight times",
+      "url": "https://mantripping.com/international/costa-rica.html"
+    },
+    {
+      "title": "Groomsday: Jacó guide",
+      "note": "Costa Rica daily budget and flight times",
+      "url": "https://groomsday.com/blogs/guides/jaco-costa-rica-bachelor-party"
+    },
+    {
+      "title": "Farmers' Almanac: Easter 2027",
+      "note": "Dates (search result)",
+      "url": "https://www.farmersalmanac.com/?p=25518"
+    },
+    {
+      "title": "NCAA 2027 tournament schedule",
+      "note": "Dates (search result)",
+      "url": "https://www.ncaa.com/news/basketball-men/mml-official-bracket/ncaa-bracket-printable-march-madness-bracket-pdf"
+    }
+  ]
+}
